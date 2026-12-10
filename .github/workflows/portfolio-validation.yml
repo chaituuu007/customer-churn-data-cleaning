@@ -1,0 +1,17 @@
+name: Notebook runtime test
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+jobs:
+  execute-notebook:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install pandas nbconvert ipykernel
+      - run: jupyter nbconvert --to notebook --execute --inplace customer_churn_data_cleaning.ipynb --ExecutePreprocessor.timeout=120
+      - name: Verify cleaned dataset
+        run: test -s customer_churn_sample_cleaned.csv
