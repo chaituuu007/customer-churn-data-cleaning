@@ -1,15 +1,6 @@
 # Customer Churn Data Cleaning & Validation
 
-
-<p align="center">
-  <img src="assets/project-overview.svg" alt="customer churn data cleaning project overview" width="100%">
-</p>
-
-
-<p align="center">
-  <img src="assets/project-overview.svg" alt="customer churn data cleaning project overview" width="100%">
-</p>
-
+![customer churn data cleaning project overview](https://raw.githubusercontent.com/chaituuu007/customer-churn-data-cleaning/main/assets/project-overview.svg)
 A beginner-friendly Pandas notebook that prepares a sample customer churn dataset for downstream analysis by checking its structure, standardizing column names, validating numeric fields and exporting a cleaned CSV.
 
 ## What the notebook does
