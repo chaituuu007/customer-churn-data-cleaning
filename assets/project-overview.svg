@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+<title id="title">CUSTOMER DATA CLEANING</title><desc id="desc">Quality checks • standardization • validation</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101B31"/><stop offset="1" stop-color="#172D48"/></linearGradient><radialGradient id="glow"><stop offset="0" stop-color="#159B8B" stop-opacity=".25"/><stop offset="1" stop-color="#159B8B" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="420" rx="26" fill="url(#bg)"/><circle cx="920" cy="200" r="330" fill="url(#glow)"/><path d="M0 355C220 300 360 440 590 360S980 300 1200 360V420H0Z" fill="#fff" opacity=".025"/>
+<rect x="70" y="68" width="250" height="34" rx="17" fill="#159B8B" opacity=".18"/><circle cx="91" cy="85" r="5" fill="#159B8B"/><text x="108" y="91" fill="#159B8B" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2">PANDAS WORKFLOW</text>
+<text x="70" y="175" fill="#F4F7FB" font-family="Arial,sans-serif" font-size="36" font-weight="700" letter-spacing=".4">CUSTOMER DATA CLEANING</text>
+<text x="70" y="220" fill="#C2CDDA" font-family="Arial,sans-serif" font-size="18">Quality checks • standardization • validation</text>
+<rect x="70" y="270" width="58" height="5" rx="2.5" fill="#159B8B"/><text x="70" y="315" fill="#8FA1B6" font-family="Arial,sans-serif" font-size="14">PORTFOLIO PROJECT • YALAMANCHILI CHAITANYA</text>
+<rect x="600" y="125" width="300" height="220" rx="16" fill="#fff" opacity=".08" stroke="#fff" stroke-opacity=".25"/><g stroke="#fff" stroke-opacity=".28"><path d="M620 180H880M620 225H880M620 270H880M620 315H880M710 145V330M800 145V330"/></g><g fill="#159B8B"><rect x="630" y="148" width="58" height="18" rx="5"/><rect x="730" y="193" width="42" height="18" rx="5"/><rect x="820" y="238" width="44" height="18" rx="5"/></g><g fill="#E8F0F8" opacity=".8"><rect x="630" y="193" width="50" height="8" rx="4"/><rect x="730" y="238" width="50" height="8" rx="4"/><rect x="630" y="283" width="50" height="8" rx="4"/></g>
+</svg>
